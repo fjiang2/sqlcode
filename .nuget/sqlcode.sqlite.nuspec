@@ -1,19 +1,26 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
-    <metadata>
-        <id>sqlcode.sqlite</id>
-        <version>1.1.0</version>
-        <title>SQLite Agent</title>
-        <authors>datconn</authors>
-        <license type="expression">MIT</license>
-        <projectUrl>https://github.com/fjiang2/sqlcode/</projectUrl>
-        <requireLicenseAcceptance>true</requireLicenseAcceptance>
-        <description>
+  <metadata>
+    <id>sqlcode.sqlite</id>
+    <version>1.2.1</version>
+    <title>SQLite Agent</title>
+    <authors>datconn</authors>
+    <license type="expression">MIT</license>
+    <projectUrl>https://github.com/fjiang2/sqlcode/</projectUrl>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <description>
             Access SQLite database engine
         </description>
-        <summary>SQLite database interface</summary>
-        <releaseNotes>
-            11/24/2024 v1.1.0
+    <summary>SQLite database interface</summary>
+    <releaseNotes>
+		12/22/2026 v1.2.1
+		Improvements/Enhancements:
+		1.
+		2.
+		Bug Fixes:
+		1.
+		2.
+		11/24/2024 v1.1.0
             Improvements/Enhancements:
             1.
             2.
@@ -49,21 +56,21 @@
             9/18/2021 v1.0.7
             Improvements:
             1. First release
-        </releaseNotes>
-        <dependencies>
-            <group targetFramework=".NETFramework4.8">
-                <dependency id="sqlcode" version="1.1.0" />
-                <dependency id="System.Data.SQLite" version="1.0.118" />
-            </group>
-            <group targetFramework=".NET8.0">
-                <dependency id="sqlcode" version="1.1.0" />
-                <dependency id="System.Data.SQLite" version="1.0.118" />
-                <dependency id="Microsoft.Data.SqlClient" version="6.0.2" />
-            </group>
-        </dependencies>
-    </metadata>
-    <files>
-        <file src="..\sqlcode.sqlite\bin\Release\net48\sqlcode.sqlite.dll" target="lib\net48\sqlcode.sqlite.dll" />
-        <file src="..\sqlcode.sqlite\bin\Release\net7.0\sqlcode.sqlite.dll" target="lib\net7.0\sqlcode.sqlite.dll" />
-    </files>
+</releaseNotes>
+    <dependencies>
+      <group targetFramework=".NETFramework4.8">
+        <dependency id="sqlcode" version="1.2.1" />
+        <dependency id="System.Data.SQLite" version="1.0.118" />
+      </group>
+      <group targetFramework=".NET8.0">
+        <dependency id="sqlcode" version="1.2.1" />
+        <dependency id="System.Data.SQLite" version="1.0.118" />
+        <dependency id="Microsoft.Data.SqlClient" version="6.0.2" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="..\sqlcode.sqlite\bin\Release\net48\sqlcode.sqlite.dll" target="lib\net48\sqlcode.sqlite.dll" />
+    <file src="..\sqlcode.sqlite\bin\Release\net7.0\sqlcode.sqlite.dll" target="lib\net7.0\sqlcode.sqlite.dll" />
+  </files>
 </package>
